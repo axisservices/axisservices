@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://mehdi99-0.github.io"><b>🌐 Website</b></a> ·
   <a href="https://wa.me/213540079328">WhatsApp</a> ·
+  <a href="mailto:off.axis.services@gmail.com">Email</a> ·
   <a href="https://t.me/axis_services">Telegram</a> ·
   <a href="https://www.facebook.com/share/1DSZr1SwYz/">Facebook</a> ·
   <a href="https://www.instagram.com/off.axis.services">Instagram</a> ·
@@ -63,4 +64,4 @@ human-centered support.
 
 **Axis Services – Your Digital World, Simplified.**
 
-📍 Cité Carrière, Kherrata, Béjaïa — Algeria · 📱 WhatsApp: 0540 07 93 28
+📍 Cité Carrière, Kherrata, Béjaïa — Algeria · 📱 WhatsApp: 0540 07 93 28 · ✉️ off.axis.services@gmail.com
