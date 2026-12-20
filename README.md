@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://mehdi99-0.github.io/logo-axis-fond-blanc.png" alt="AXIS SERVICES" width="380">
+  <img src="https://axisservices.github.io/logo-axis-fond-blanc.png" alt="AXIS SERVICES" width="380">
 </p>
 
 <h3 align="center">Digital Solutions. IT Services. Simplified Experiences.</h3>
 
 <p align="center">
-  <a href="https://mehdi99-0.github.io"><b>🌐 Website</b></a> ·
+  <a href="https://axisservices.github.io"><b>🌐 Website</b></a> ·
   <a href="https://wa.me/213540079328">WhatsApp</a> ·
   <a href="mailto:off.axis.services@gmail.com">Email</a> ·
   <a href="https://t.me/axis_services">Telegram</a> ·
@@ -49,7 +49,7 @@ innovation, reliability, and personalized support.
 
 ## 📦 Our Product
 
-**[TCF PREP 2](https://github.com/mehdi99-0/tcf-prep-2)**: offline Windows software to prepare for the TCF
+**[TCF PREP 2](https://github.com/axisservices/tcf-prep-2)**: offline Windows software to prepare for the TCF
 (Tout Public and Canada). It includes 150 mock exams, audio comprehension, scoring from 100 to 699 with CEFR and
 NCLC levels, quizzes and progress tracking.
 
