@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mehdi99-0.github.io/logo-axis.png" alt="AXIS SERVICES" width="360">
+  <img src="https://mehdi99-0.github.io/logo-axis-fond-blanc.png" alt="AXIS SERVICES" width="380">
 </p>
 
 <h3 align="center">Digital Solutions. IT Services. Simplified Experiences.</h3>
