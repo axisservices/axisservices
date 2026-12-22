@@ -49,7 +49,7 @@ innovation, reliability, and personalized support.
 
 ## 📦 Our Product
 
-**[TCF PREP 2](https://github.com/axisservices/tcf-prep-2)**: offline Windows software to prepare for the TCF
+**[AXIS Français](https://github.com/axisservices/tcf-prep-2)**: offline Windows software to prepare for the TCF
 (Tout Public and Canada). It includes 150 mock exams, audio comprehension, scoring from 100 to 699 with CEFR and
 NCLC levels, quizzes and progress tracking.
 
