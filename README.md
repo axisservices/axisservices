@@ -50,7 +50,7 @@ innovation, reliability, and personalized support.
 ## 📦 Our Product
 
 **[AXIS Français](https://github.com/axisservices/tcf-prep-2)**: offline Windows software to prepare for the TCF
-(Tout Public, Canada and DAP). It includes 200 mock exams, single-section timed practice, audio comprehension,
+(Tout Public, Canada and DAP). It includes 211 mock exams, single-section timed practice, audio comprehension,
 scoring from 100 to 699 with CEFR and NCLC levels, revision sheets, model answers, quizzes and progress tracking.
 
 ## 💻 Technology Interests
