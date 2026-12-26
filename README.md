@@ -51,8 +51,9 @@ innovation, reliability, and personalized support.
 
 **[AXIS Français](https://github.com/axisservices/tcf-prep-2)**: offline Windows software to prepare for the TCF
 (Tout Public, Canada and DAP). It includes 250 mock exams, single-section timed practice, audio comprehension,
-scoring from 100 to 699 with CEFR and NCLC levels, revision sheets, model answers, quizzes, progress tracking and a
-general guide to Canada's Express Entry.
+scoring from 100 to 699 with CEFR and NCLC levels, an offline writing checker, speaking practice, 60 dictations,
+revision sheets, model answers, letter and CV templates, quizzes, progress tracking and a general guide to Canada's
+Express Entry.
 
 ## 💻 Technology Interests
 
